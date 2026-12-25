@@ -1,5 +1,5 @@
 summary: A modern diagram scripting language that turns text to diagrams
-webpage: https://github.com/terrastruct/d2
-version: 0.7.0 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2025.07.25/d2-0.7.0-openbsd-7.4-amd64.release.tar.xz 
-bin-sha: c3ccbfc08ad13a6af027357d9407d14ac9ae2e4c93a10b4440c71c4488d67441
+webpage: https://github.com/d2lang/d2
+version: 0.12.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2026.12.25/d2-0.12.0-openbsd-7.4-amd64.release.tar.xz
+bin-sha: fb70a54496e730307294225b6a50fceea90c1da770ea42d5213c845645b39dd4

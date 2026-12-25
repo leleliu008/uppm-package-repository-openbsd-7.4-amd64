@@ -1,5 +1,5 @@
 summary: Apply a diff file to an original
 webpage: https://savannah.gnu.org/projects/patch
-version: 2.7.6 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2025.07.25/patch-2.7.6-openbsd-7.4-amd64.release.tar.xz 
-bin-sha: e87ec84216b4fa5b1eed9866d3d0a770eb4ecaa396f5bbd0158a4ba64d426cd1
+version: 2.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2026.12.25/patch-2.8-openbsd-7.4-amd64.release.tar.xz
+bin-sha: 869c51d3176922fafeca2fa7afe1eea80640688b61b3c8e5709abe86c82cf319

@@ -1,5 +1,5 @@
 summary: Display directories as trees (with optional color/HTML output)
 webpage: https://oldmanprogrammer.net/source.php?dir=projects/tree
-version: 2.2.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2025.07.25/tree-2.2.1-openbsd-7.4-amd64.release.tar.xz 
-bin-sha: 082fc8af56f43dcc444f15a5d7a5698d71a77716c43eb12a9dc62deb8def4715
+version: 2.2.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2026.12.25/tree-2.2.1-openbsd-7.4-amd64.release.tar.xz
+bin-sha: b06f9df856cfedbacf22e078b9b3ac5a98fbdb5caf2408f5abcc8a11b88ca28e
