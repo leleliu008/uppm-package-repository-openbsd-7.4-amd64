@@ -1,5 +1,5 @@
 summary: A free, general-purpose data compression with a high compression ratio
 webpage: https://tukaani.org/xz
-version: 5.8.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2026.12.25/xz-5.8.3-openbsd-7.4-amd64.release.tar.xz
-bin-sha: 90ddb46cbee9246f0fba19b290a0a1345fd76913e5d78fe3191c3f079ab48284
+version: 5.8.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2027.01.01/xz-5.8.5-openbsd-7.4-amd64.release.tar.xz
+bin-sha: 830dfeb8bad4980229a8d60dda546e02027a7f1826590eba540dfc4f65b01693

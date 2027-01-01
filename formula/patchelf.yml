@@ -1,5 +1,5 @@
 summary: A small utility to modify ELF files
 webpage: https://github.com/NixOS/patchelf
-version: 0.19.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2026.12.25/patchelf-0.19.1-openbsd-7.4-amd64.release.tar.xz
-bin-sha: 462b8e384f440cb8c2561b69e8d10c1099cb8344f49b7668a66fa3cd7dfdfc0f
+version: 0.19.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2027.01.01/patchelf-0.19.3-openbsd-7.4-amd64.release.tar.xz
+bin-sha: 664e40ee8105148886a13646382d6227eab65d964c41e5c1c7f660335e19552e

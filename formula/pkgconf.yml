@@ -1,5 +1,5 @@
 summary: Reimplementation of pkg-config
 webpage: https://github.com/pkgconf/pkgconf
 version: 3.0.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2026.12.25/pkgconf-3.0.11-openbsd-7.4-amd64.release.tar.xz
-bin-sha: 16bc5769e7ecfa5b498634878062bafa34e30950456c192c45c1e616623917d4
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2027.01.01/pkgconf-3.0.11-openbsd-7.4-amd64.release.tar.xz
+bin-sha: 73d5405f0af3ecd3a86493106e703303064c4e00725cb3f97a7690e4ba67f00f

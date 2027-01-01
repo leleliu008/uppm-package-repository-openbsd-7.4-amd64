@@ -1,5 +1,5 @@
 summary: GNU version of the tar archiving utility
 webpage: https://www.gnu.org/software/tar
 version: 1.35
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2026.12.25/gtar-1.35-openbsd-7.4-amd64.release.tar.xz
-bin-sha: e82d6ce57a7ea703c3d3466c55a2ad10c696e9770f306920fecd394e23d4f88f
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2027.01.01/gtar-1.35-openbsd-7.4-amd64.release.tar.xz
+bin-sha: 570bd199443742d83686d019775d01254438ff2eda6cd5706e23503cbffd1405

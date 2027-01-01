@@ -1,5 +1,5 @@
 summary: Cross-platform make
 webpage: https://www.cmake.org/
 version: 3.31.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2026.12.25/cmake-3.31.12-openbsd-7.4-amd64.release.tar.xz
-bin-sha: e0f2e5bbcd8a91c6217aaaaa82a2462900116cb50f365566111ed12eff1b8cdb
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2027.01.01/cmake-3.31.12-openbsd-7.4-amd64.release.tar.xz
+bin-sha: 933670b81b0061d37eea280ac3abced451ce0561a0eb5cfc428b42424a9a34b3

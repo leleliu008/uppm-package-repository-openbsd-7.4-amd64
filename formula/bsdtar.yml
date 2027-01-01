@@ -1,5 +1,5 @@
 summary: BSD tar
 webpage: https://www.libarchive.org/
 version: 3.8.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2026.12.25/bsdtar-3.8.12-openbsd-7.4-amd64.release.tar.xz
-bin-sha: 144f2ad2a300b2843a0d513944bd9f961e0ea58e07223a806cea603f61970a21
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.4-amd64/releases/download/2027.01.01/bsdtar-3.8.12-openbsd-7.4-amd64.release.tar.xz
+bin-sha: 5b4d38ff497f987d769812889d89f1dbf3d5d6431abc978996ca1ff7ffe2c7d4
